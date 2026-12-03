@@ -1,3 +1,10 @@
+# Crud-Release v0.1 (12/3/26)
+I forgot to like, actually put anything here on github, whoops. Anyways this is a barely functioning build of Myna that you can just slap into the modded characters folder and run it, none of the attacks have proper attack values, which is something I plan to do later because it's all just balancing at the end of the day.
+## Plans
+- Keep adding attacks, especially a super.
+- Get a projectile to work
+- top up sprite work
+
 # Pre-Release v0.0.1 (11/18/26)
 - Added Attack *Slideshow*, 8frame grounded upwards slash with Horizontal Slider variance movement
 - Added Special *Noclip*, slow 20frame teleport using XYPlot variance which resets vertical velocity, but preserves horizontal velocity during the teleport. w/ 'Bump' toggle, which instead resets all velocity as you exit the teleport with a jump. 6frames of invulnerability during teleport, and full grab invulnerability to alternative a throwtech
