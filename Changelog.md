@@ -1,8 +1,9 @@
 # Crud-Release v0.1 (12/3/26)
 I forgot to like, actually put anything here on github, whoops. Anyways this is a barely functioning build of Myna that you can just slap into the modded characters folder and run it, none of the attacks have proper attack values, which is something I plan to do later because it's all just balancing at the end of the day.
+- Added Blast, 6frame Aerial Movement option that gives Myna an active hitbox when moving, functioning both as a light movement tool, and a combo keeper
 ## Plans
 - Keep adding attacks, especially a super.
-- Get a projectile to work
+- Add an explosion projectile to Blast to increase the overall range of the initial hitbox
 - top up sprite work
 
 # Pre-Release v0.0.1 (11/18/26)
