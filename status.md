@@ -1,5 +1,5 @@
 # Status Report 12/1/26
-
+*These are just more files that are required for finals and grading, ignore this.*
 #### Your name
 
 Mikail
