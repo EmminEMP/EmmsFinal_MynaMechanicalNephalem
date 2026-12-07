@@ -1,3 +1,23 @@
+# DueDate-Release v0.2 (12/7/26)
+And as such, the beginning of the end. Hoping my project is received well.
+- Added Stretch, 6frame lift option with deceptively high knockback
+- Added Raise, a 5frame upwards sniper rifle pommel strike move used to redirect DI
+- Added Ground, a 14frame overhead Comically large Hammer strike used both as an antiair, and a shield punish
+- Added Rechamber, a 6frame and 12frame two hit sniper swing with stable aerial use
+- Added Bladecatch, a 6frame, Aerial, horizontal slider move used to adjust movement direction. Reverse knockback to drag the opponent downwards
+- Added Multitool, a 5frame and 10frame Aerial spinning move with inverse knockback so that both hitboxes land. Slower and less range, but with knockback that allows for combo keeping
+- Adjusted Cleave's movement to be more horizontal in aerial to make Stretch unique
+- Adjusted Noclip to have better hit-stun and more teleport range
+- Adjusted Tspin's first hitbox so that it follows up easier into the second hitbox
+- Adjusted Misfire's first hitbox knockback to be more upwards linear, so that landing both hitboxes requires setup.
+- Changed Misfire to a Super move
+- Added SFX work to many attacks, some special sounds for the more unique moves
+## Plans
+- Work on a showcase video for the final. It was a fun run yall, but finals weeks is bout to kick my behind
+### Plans (After my Finals)
+- Continue improving SFX
+- Work on a release date for a Steam Workshop page
+
 # Crud-Release v0.1 (12/6/26)
 Well the workflow is beginning to set in, time to actually make some pretty decent progress instead of playing Mindustry and waiting for Sea of Sorrow
 - Added Twirl, 4frame multihit Aerial with drag down properties. Supa small hitbox but super strong ig.
@@ -10,6 +30,7 @@ Well the workflow is beginning to set in, time to actually make some pretty dece
 - Add explosion projectile to Blast **And** Misfire
 - You really need to work on sfx and damage calculating now. It's starting to get really annoying to balance, (then again, It's my mod, I can do whatever I want)
 - Survive
+  
 # Crud-Release v0.0 (12/3/26)
 I forgot to like, actually put anything here on github, whoops. Anyways this is a barely functioning build of Myna that you can just slap into the modded characters folder and run it, none of the attacks have proper attack values, which is something I plan to do later because it's all just balancing at the end of the day.
 - Added Blast, 6frame Aerial Movement option that gives Myna an active hitbox when moving, functioning both as a light movement tool, and a combo keeper
