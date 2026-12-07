@@ -1,4 +1,16 @@
-# Crud-Release v0.1 (12/3/26)
+# Crud-Release v0.1 (12/6/26)
+Well the workflow is beginning to set in, time to actually make some pretty decent progress instead of playing Mindustry and waiting for Sea of Sorrow
+- Added Twirl, 4frame multihit Aerial with drag down properties. Supa small hitbox but super strong ig.
+- Added Cleave, 8frame slashing move that (doesnt yet) change hurtbox
+- Added Feint, a 12frame special spacing move with situational use, but very good damage
+- Added Tspin, 10frame special two hit drag move, use to lift opponent
+- Added Misfire, a two-part, 8frame & 18frame upwards sniper shot (It's a special rn but it'll def be a super) First hit is a swing of the gun which drags the opponent, second hit is a massive upwards hitbox which resets vertical momentum and pulls you straight down.
+## Plans
+- Change Noclip to actually be useful (shorter startup, longer teleport range)
+- Add explosion projectile to Blast **And** Misfire
+- You really need to work on sfx and damage calculating now. It's starting to get really annoying to balance, (then again, It's my mod, I can do whatever I want)
+- Survive
+# Crud-Release v0.0 (12/3/26)
 I forgot to like, actually put anything here on github, whoops. Anyways this is a barely functioning build of Myna that you can just slap into the modded characters folder and run it, none of the attacks have proper attack values, which is something I plan to do later because it's all just balancing at the end of the day.
 - Added Blast, 6frame Aerial Movement option that gives Myna an active hitbox when moving, functioning both as a light movement tool, and a combo keeper
 ## Plans
