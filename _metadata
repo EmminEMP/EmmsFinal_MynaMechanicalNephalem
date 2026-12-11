@@ -1,0 +1,13 @@
+{
+  "name": "Myna",
+  "friendly_name": "MY/NA - Mechanical Nephalem",
+  "description": "Barely Functioning Version Lmao",
+  "author": "Emm",
+  "version": "2.0",
+  "link": "",
+  "id": "496451068532",
+  "requires": ["char_loader"],
+  "overwrites": false,
+  "priority": 0,
+  "client_side": true
+}
